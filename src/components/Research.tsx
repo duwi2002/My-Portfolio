@@ -1,5 +1,6 @@
 import { researchFocus } from '../data';
 import { useScrollReveal } from '../hooks/useScrollReveal';
+import { Microscope, Shield, Zap, Target } from 'lucide-react';
 import './Research.css';
 
 export default function Research() {
@@ -9,7 +10,9 @@ export default function Research() {
     <section id="research" className="section">
       <div className="container" ref={ref}>
         <div className="section-header reveal">
-          <span className="research__label">🔬 Research</span>
+          <span className="research__label">
+            <Microscope className="icon-inline" size={18} /> Research
+          </span>
           <h2 className="section-title">Research Focus</h2>
           <p className="section-subtitle">
             Bridging academia and industry through applied research
@@ -25,9 +28,9 @@ export default function Research() {
             {researchFocus.metrics.map((metric) => (
               <div key={metric.title} className="research__metric">
                 <div className="research__metric-icon">
-                  {metric.title === 'Safety' && '🛡️'}
-                  {metric.title === 'Efficiency' && '⚡'}
-                  {metric.title === 'Reliability' && '🎯'}
+                  {metric.title === 'Safety' && <Shield size={20} />}
+                  {metric.title === 'Efficiency' && <Zap size={20} />}
+                  {metric.title === 'Reliability' && <Target size={20} />}
                 </div>
                 <div className="research__metric-content">
                   <span className="research__metric-title">{metric.title}</span>

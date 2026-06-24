@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { developerProfile } from '../data';
 import { useScrollReveal } from '../hooks/useScrollReveal';
+import { Mail, Phone, MapPin, Send, Check } from 'lucide-react';
 import './Contact.css';
 
 export default function Contact() {
@@ -17,7 +18,9 @@ export default function Contact() {
     <section id="contact" className="section">
       <div className="container" ref={ref}>
         <div className="section-header reveal">
-          <span className="contact__label">✉️ Contact</span>
+          <span className="contact__label">
+            <Mail className="icon-inline" size={18} /> Contact
+          </span>
           <h2 className="section-title">Get In Touch</h2>
           <p className="section-subtitle">
             Have a project in mind? Let's discuss and bring your ideas to life
@@ -28,7 +31,7 @@ export default function Contact() {
           <div className="contact__info">
             <div className="contact__info-card glass-card">
               <div className="contact__info-item">
-                <div className="contact__info-icon">📧</div>
+                <div className="contact__info-icon"><Mail size={20} /></div>
                 <div className="contact__info-content">
                   <span className="contact__info-label">Email</span>
                   <span className="contact__info-value">{developerProfile.email}</span>
@@ -36,7 +39,7 @@ export default function Contact() {
               </div>
 
               <div className="contact__info-item">
-                <div className="contact__info-icon">📱</div>
+                <div className="contact__info-icon"><Phone size={20} /></div>
                 <div className="contact__info-content">
                   <span className="contact__info-label">Phone</span>
                   <span className="contact__info-value">{developerProfile.phone}</span>
@@ -44,7 +47,7 @@ export default function Contact() {
               </div>
 
               <div className="contact__info-item">
-                <div className="contact__info-icon">📍</div>
+                <div className="contact__info-icon"><MapPin size={20} /></div>
                 <div className="contact__info-content">
                   <span className="contact__info-label">Location</span>
                   <span className="contact__info-value">{developerProfile.location}</span>
@@ -113,7 +116,11 @@ export default function Contact() {
               type="submit"
               className={`btn btn-primary contact__submit ${submitted ? 'contact__submit--sent' : ''}`}
             >
-              {submitted ? '✓ Message Sent!' : 'Send Message →'}
+              {submitted ? (
+                <><Check className="icon-inline" size={18} /> Message Sent!</>
+              ) : (
+                <><Send className="icon-inline" size={18} /> Send Message</>
+              )}
             </button>
           </form>
         </div>

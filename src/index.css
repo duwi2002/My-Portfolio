@@ -328,6 +328,11 @@ img {
 .animate-scale-in { animation: scaleIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
 .animate-border-pulse { animation: borderPulse 3s ease-in-out infinite; }
 
+.icon-inline {
+  display: inline-block;
+  vertical-align: text-bottom;
+}
+
 /* ─── Scrollbar ─── */
 ::-webkit-scrollbar {
   width: 6px;

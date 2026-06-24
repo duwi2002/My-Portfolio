@@ -1,5 +1,6 @@
 import { timelineData } from '../data';
 import { useScrollReveal } from '../hooks/useScrollReveal';
+import { GraduationCap } from 'lucide-react';
 import './Timeline.css';
 
 export default function Timeline() {
@@ -9,7 +10,9 @@ export default function Timeline() {
     <section id="timeline" className="section">
       <div className="container" ref={ref}>
         <div className="section-header reveal">
-          <span className="timeline__label">🎓 Education</span>
+          <span className="timeline__label">
+            <GraduationCap className="icon-inline" size={18} /> Education
+          </span>
           <h2 className="section-title">My Journey</h2>
           <p className="section-subtitle">
             Academic milestones that shaped my career

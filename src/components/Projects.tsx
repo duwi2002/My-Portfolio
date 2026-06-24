@@ -1,5 +1,6 @@
 import { projectsData } from '../data';
 import { useScrollReveal } from '../hooks/useScrollReveal';
+import { Folder } from 'lucide-react';
 import './Projects.css';
 
 export default function Projects() {
@@ -23,7 +24,7 @@ export default function Projects() {
               className={`projects__card glass-card reveal reveal-delay-${(idx % 3) + 1}`}
             >
               <div className="projects__card-header">
-                <span className="projects__emoji">{project.image || '📁'}</span>
+                <span className="projects__emoji">{project.image || <Folder size={32} />}</span>
                 <div className="projects__card-links">
                   <a href="#" className="projects__link" title="View Code">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">

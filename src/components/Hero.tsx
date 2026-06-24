@@ -1,4 +1,5 @@
 import { developerProfile } from '../data';
+import { Mail, Rocket } from 'lucide-react';
 import './Hero.css';
 
 export default function Hero() {
@@ -28,10 +29,10 @@ export default function Hero() {
 
           <div className="hero__actions">
             <a href="#contact" className="btn btn-primary">
-              <span>✉️</span> Get In Touch
+              <Mail className="icon-inline" size={18} /> Get In Touch
             </a>
             <a href="#projects" className="btn btn-outline">
-              <span>🚀</span> View Projects
+              <Rocket className="icon-inline" size={18} /> View Projects
             </a>
           </div>
 
@@ -64,23 +65,7 @@ export default function Hero() {
           <div className="hero__avatar animate-float">
             <div className="hero__avatar-ring" />
             <div className="hero__avatar-inner">
-              <svg className="hero__avatar-svg" viewBox="0 0 200 200" fill="none">
-                <circle cx="100" cy="100" r="95" stroke="currentColor" strokeWidth="0.5" strokeDasharray="4 6" opacity="0.3" />
-                <circle cx="100" cy="100" r="80" stroke="currentColor" strokeWidth="0.5" strokeDasharray="2 4" opacity="0.2" />
-                {/* Head */}
-                <ellipse cx="100" cy="72" rx="32" ry="36" stroke="currentColor" strokeWidth="1.5" opacity="0.6" />
-                {/* Eyes */}
-                <circle cx="88" cy="68" r="3" fill="currentColor" opacity="0.7" />
-                <circle cx="112" cy="68" r="3" fill="currentColor" opacity="0.7" />
-                {/* Smile */}
-                <path d="M92 82 Q100 90 108 82" stroke="currentColor" strokeWidth="1.5" fill="none" opacity="0.6" />
-                {/* Body */}
-                <path d="M68 108 Q60 140 80 165 L120 165 Q140 140 132 108" stroke="currentColor" strokeWidth="1.5" fill="none" opacity="0.4" strokeDasharray="6 4" />
-                {/* Code symbols */}
-                <text x="40" y="45" fill="currentColor" fontSize="12" opacity="0.3" fontFamily="monospace">&lt;/&gt;</text>
-                <text x="140" y="155" fill="currentColor" fontSize="10" opacity="0.2" fontFamily="monospace">{ }</text>
-                <text x="145" y="50" fill="currentColor" fontSize="11" opacity="0.25" fontFamily="monospace">fn()</text>
-              </svg>
+              <img src={developerProfile.avatarUrl} alt={developerProfile.name} className="hero__avatar-img" />
             </div>
           </div>
         </div>

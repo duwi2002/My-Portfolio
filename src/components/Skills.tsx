@@ -1,5 +1,6 @@
 import { skillsData } from '../data';
 import { useScrollReveal } from '../hooks/useScrollReveal';
+import { Zap } from 'lucide-react';
 import './Skills.css';
 
 export default function Skills() {
@@ -22,7 +23,7 @@ export default function Skills() {
               key={skill.name}
               className={`skills__card glass-card reveal reveal-delay-${(idx % 4) + 1}`}
             >
-              <div className="skills__icon">{skill.icon || '⚡'}</div>
+              <div className="skills__icon">{skill.icon || <Zap size={24} />}</div>
               <span className="skills__name">{skill.name}</span>
               <div className="skills__shine" />
             </div>

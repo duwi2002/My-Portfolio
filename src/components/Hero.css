@@ -153,11 +153,11 @@
   overflow: hidden;
 }
 
-.hero__avatar-svg {
-  width: 240px;
-  height: 240px;
-  color: var(--accent);
-  opacity: 0.7;
+.hero__avatar-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
 }
 
 /* Scroll indicator */
