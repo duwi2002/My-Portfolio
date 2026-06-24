@@ -46,7 +46,7 @@ export default function Navbar() {
       <div className="container navbar__inner">
         <a href="#home" className="navbar__logo">
           <span className="navbar__logo-bracket">&lt;</span>
-          OualiCode
+          Duwini Dharmasena
           <span className="navbar__logo-bracket"> /&gt;</span>
         </a>
 
